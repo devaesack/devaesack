@@ -6,8 +6,9 @@
 
 <p>
   <a href="https://github.com/devaesack?tab=repositories"><img src="https://img.shields.io/badge/Repositories-8-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/your-linkedin-id"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:devaesack@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/devaesack
+"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 </div>
@@ -21,7 +22,7 @@ I am a passionate software developer who enjoys building practical, user-friendl
 - 🔭 Currently building full-stack web applications with Flask and PostgreSQL
 - 🌱 Learning more about clean architecture and responsive design
 - 💬 Ask me about Python, Flask, or database design
-- 📫 Reach me at your-email@example.com
+- 📫 Reach me at devaesack@gmail.com
 
 ---
 
@@ -108,8 +109,9 @@ I am a passionate software developer who enjoys building practical, user-friendl
 I'm always open to collaborating on interesting projects and discussing new ideas. Feel free to reach out!
 
 <p align="center">
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/your-linkedin-id"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:devaesack@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/devaesack
+"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 <div align="center">
